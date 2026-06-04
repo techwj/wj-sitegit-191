@@ -1,0 +1,59 @@
+{
+  "siteId": "aromatherapy-atmosphere-creation",
+  "generatedAt": "2026-06-04T11:36:03.122819",
+  "categories": [
+    "beginner-aromatherapy-atmosphere-creation",
+    "advanced-aromatherapy-atmosphere-creation",
+    "tips-aromatherapy-atmosphere-creation",
+    "history-aromatherapy-atmosphere-creation",
+    "trending-aromatherapy-atmosphere-creation",
+    "tutorials-aromatherapy-atmosphere-creation"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-aromatherapy-atmosphere-creation",
+      "category_name": "Beginner Aromatherapy Atmosphere Creation"
+    },
+    {
+      "category_slug": "advanced-aromatherapy-atmosphere-creation",
+      "category_name": "Advanced Aromatherapy Atmosphere Creation"
+    },
+    {
+      "category_slug": "tips-aromatherapy-atmosphere-creation",
+      "category_name": "Aromatherapy Atmosphere Creation Tips"
+    },
+    {
+      "category_slug": "history-aromatherapy-atmosphere-creation",
+      "category_name": "Aromatherapy Atmosphere Creation History"
+    },
+    {
+      "category_slug": "trending-aromatherapy-atmosphere-creation",
+      "category_name": "Trending Aromatherapy Atmosphere Creation"
+    },
+    {
+      "category_slug": "tutorials-aromatherapy-atmosphere-creation",
+      "category_name": "Aromatherapy Atmosphere Creation Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "aromatherapy-atmosphere-creation",
+    "color_scheme": {
+      "name": "Warm Orange",
+      "primary": "#c2410c",
+      "secondary": "#f97316",
+      "accent": "#fdba74",
+      "background": "#fff7ed",
+      "text": "#7c2d12",
+      "light": "#ffedd5"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "centered",
+    "site_title": "Aromatherapy Atmosphere Creation Central",
+    "articles_per_row": 2
+  }
+}
